@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Arena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    <div id="ui-sidebar">
+      <h1>PIXEL ARENA</h1>
+      <ul id="leaderboard">
+        <!-- Leaderboard items will be injected here -->
+      </ul>
+      <div class="controls-hint">
+        ARROWS / WASD to Move<br>
+        Tag others to score!
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="socket.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
